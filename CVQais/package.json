@@ -1,0 +1,28 @@
+{
+  "name": "CVQais",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "@artmizu/nuxt-prometheus": "^3.0.3",
+    "@askdoppler/nuxt": "^0.3.11",
+    "@atoms-studio/nuxt-swiftsearch": "^1.3.2",
+    "@nuxt/content": "^3.14.0",
+    "@nuxt/eslint": "^1.15.2",
+    "@nuxt/ui": "^4.8.2",
+    "@nuxthub/core": "^0.10.7",
+    "@nuxtjs/supabase": "^2.0.9",
+    "better-sqlite3": "^12.10.0",
+    "eslint": "^10.4.1",
+    "nuxt": "^4.4.7",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^5.9.3",
+    "vue": "^3.5.35",
+    "vue-router": "^5.1.0"
+  }
+}
