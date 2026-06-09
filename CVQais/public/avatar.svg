@@ -1,0 +1,21 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" rx="160" fill="#050816"/>
+  <circle cx="600" cy="480" r="230" fill="url(#paint0_radial)"/>
+  <path d="M330 920c40-128 157-220 270-220s230 92 270 220" stroke="url(#paint1_linear)" stroke-width="44" stroke-linecap="round"/>
+  <circle cx="600" cy="470" r="130" fill="#E5E7EB" opacity="0.95"/>
+  <path d="M500 470c0-55 44-100 100-100s100 45 100 100c0 56-44 100-100 100s-100-44-100-100Z" fill="#0F172A" opacity="0.9"/>
+  <path d="M430 915c28-92 116-160 190-160s162 68 190 160" stroke="#E2E8F0" stroke-width="36" stroke-linecap="round" opacity="0.95"/>
+  <circle cx="450" cy="325" r="48" fill="#22C55E" opacity="0.45"/>
+  <circle cx="760" cy="280" r="84" fill="#8B5CF6" opacity="0.2"/>
+  <circle cx="790" cy="805" r="62" fill="#06B6D4" opacity="0.2"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 480) rotate(90) scale(230)">
+      <stop stop-color="#2563EB" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#0F172A" stop-opacity="0.2"/>
+    </radialGradient>
+    <linearGradient id="paint1_linear" x1="330" y1="920" x2="870" y2="920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+</svg>

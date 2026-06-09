@@ -10,6 +10,10 @@ export default defineNuxtConfig({
     '@nuxthub/core',
     '@nuxtjs/supabase',
   ],
+  supabase: {
+    redirect: false
+  },
+  css: ['~/assets/css/main.css'],
   devtools: { enabled: true },
   content: {
     // Konfigurasi tambahan untuk Nuxt Content v3 jika diperlukan
